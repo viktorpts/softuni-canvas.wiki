@@ -2,6 +2,13 @@
 
 This is a simple app, demonstrating the use of HTML5 canvas. There is an engine that exposes several drawing methods and event listeners. All of your logic can be places inside `./js/app.js` and use the provided methods to visualize results.
 
+#### Contents:
+[Installation](#install-and-run)
+
+[How to Use](#how-to-use)
+
+[Ideas](#ideas)
+
 
 ## Install and Run
 
